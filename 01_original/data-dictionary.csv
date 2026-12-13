@@ -1,0 +1,8 @@
+field,example,meaning_or_unit
+sale_id,SALE-0001,Synthetic identifier; preserve as text
+date,2026-01-01,ISO date/time
+region,East,Region; fictional practice value
+product,Product 1,Product; fictional practice value
+units,31,Units; fictional practice value
+price,289,Price; fictional practice value
+cost,25,Cost; fictional practice value
